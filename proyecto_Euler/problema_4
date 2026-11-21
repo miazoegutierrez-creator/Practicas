@@ -1,0 +1,10 @@
+def palindromo(n: int) ->int:
+    # mayor palindromo de 3 dígitos que es producto de dos números de 3 dígitos
+    mayor = 0
+    for i in range(100, 1000):
+        for j in range(100, 1000):
+            producto = i * j
+            if str(producto) == str(producto)[::-1] and producto > mayor:
+                mayor = producto
+    return mayor
+print(palindromo(3))
