@@ -1,0 +1,10 @@
+def suma_fibonacci_pares(n: int) -> int:
+    # Suma de los números pares de Fibonacci menores que n
+    a, b = 0, 1
+    suma = 0
+    while b < n:
+        if b % 2 == 0:
+            suma += b
+        a, b = b, a + b
+    return suma 
+print(suma_fibonacci_pares(4000000))

@@ -1,0 +1,14 @@
+def multiplo_5 (n:int) -> int: 
+    return sum(k for k in range(n) if k % 5 == 0
+               )
+def multiplo_3 (n:int) -> int: 
+    return sum(k for k in range(n) if k % 3 == 0
+               )
+def multiplo_15 (n:int) -> int:
+    return sum(k for k in range(n) if k % 15 == 0
+               )
+               
+
+n=1000
+resultado = multiplo_3(n) + multiplo_5(n) - multiplo_15(n)
+print(resultado)
