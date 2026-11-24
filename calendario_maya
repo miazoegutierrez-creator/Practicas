@@ -1,0 +1,42 @@
+#ingrese 5 valores 
+import numpy as np
+
+valores = []
+multiplicaciones = [1, 20, 360, 7200, 144000]
+for i in range(5):
+    valor = int(input(f"Ingrese el valor {i+1}: "))
+    resultado = valor * multiplicaciones[i]
+#crear una lista con los elementos multiplicados
+    valores.append(resultado)
+#sumar los elementos de la lista        
+suma = sum(valores)
+trece_baktun = 1872000
+if suma <= trece_baktun:
+#fechas antes del 21 de diciembre del 2012
+
+    diferencia = trece_baktun - suma
+    division = diferencia // 365.2425
+    años =2012-division
+
+    #funcion techo al valor de residuo
+    residuo = diferencia % 365.2425 
+    dia = 356 - int(np.ceil(residuo))
+    if dia <= 0:
+        años -= 1
+        dia += 365 
+else: 
+    diferencia = suma - trece_baktun
+    division = diferencia // 365.2425
+    años = 2012 + division
+    residuo = diferencia % 365.2425
+    dia = 356+ int(np.floor(residuo))
+    if dia > 365:
+        años += 1
+        dia -= 365
+
+
+print(f'El año es {años} el día es el {dia} día del año')
+
+
+#si se usar el venv de f12-programación usar ..\F12-Programacion\.venv\Scripts\Activate.ps1 y luego ejecutar el comando de abajo
+#python calendario_maya
