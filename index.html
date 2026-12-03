@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> 2 meses 👀!!! </title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #fff5f6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    .box {
+      background: white;
+      padding: 28px 22px;
+      border-radius: 18px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      max-width: 350px;
+      width: 100%;
+    }
+    input, button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border-radius: 10px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+    input {
+      border: 1.5px solid #ddd;
+      text-align: center;
+    }
+    button {
+      border: none;
+      background: #e63946;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    #msg {
+      margin-top: 12px;
+      color: #e63946;
+      min-height: 20px;
+    }
+    #sorpresa {
+      display: none;
+    }
+    svg {
+      width: 140px;
+      height: 140px;
+      margin: 10px auto;
+      display: block;
+    }
+    path {
+      fill: none;
+      stroke: #e63946;
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-dasharray: 300;
+      stroke-dashoffset: 300;
+    }
+    .dibujar {
+      animation: trazo 2s forwards, relleno 0.7s 1.8s forwards;
+    }
+    @keyframes trazo {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes relleno {
+      to { fill: #e63946; }
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div id="inicio">
+      <h2>pon la fecha SUPER importante</h2>
+      <input type="date" id="fecha" />
+      <button onclick="probar()">Ver sorpresa</button>
+      <p id="msg"></p>
+    </div>
+
+    <div id="sorpresa">
+      <h2>¡Felices 2 meses! ❤️</h2>
+      <svg viewBox="0 0 100 90">
+        <path id="corazon" d="M50,82 C50,82 10,55 10,28 C10,14 21,5 33,5 C41,5 47,10 50,16 C53,10 59,5 67,5 C79,5 90,14 90,28 C90,55 50,82 50,82 Z" />
+      </svg>
+      <p>Te amo mucho mi amor, eres lo mejor.</p>
+    </div>
+  </div>
+
+  <script>
+    const FECHA_CORRECTA = "2026-10-03";
+
+    function probar() {
+      const val = document.getElementById("fecha").value;
+      if (val === FECHA_CORRECTA) {
+        document.getElementById("inicio").style.display = "none";
+        document.getElementById("sorpresa").style.display = "block";
+        document.getElementById("corazon").classList.add("dibujar");
+      } else {
+        document.getElementById("msg").textContent = "noooo!! esa no es la fecha correcta";
+      }
+    }
+  </script>
+</body>
+</html>
