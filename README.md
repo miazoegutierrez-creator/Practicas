@@ -4,9 +4,10 @@ Repositorio con mis prácticas de programación, matemáticas y animaciones en P
 
 ## Contenido
 
-- `prueba.py` — Escena básica de prueba con Manim (`EjemploBasico`).
+- `Manim/` — Documentos con Manim.
 - `proyecto_Euler/` — Ejercicios y soluciones de Proyecto Euler.
-- `calendario_maya/` — Práctica relacionada con el calendario maya.
+- `calendario_maya` — Práctica relacionada con el calendario maya.
+- `latex_docs/` — Documentos generados en LATEX
 
 ## Cómo ejecutar el proyecto "calendario_maya"
 
@@ -25,3 +26,7 @@ Repositorio con mis prácticas de programación, matemáticas y animaciones en P
 2. Renderizar la escena de prueba:
    ```bash
    manim -pql prueba.py EjemploBasico
+
+## Cómo activar venv en LATEX
+   - **PowerShell:** `.latex_docs\venv_latex\Scripts\Activate.ps1`
+   - **Git Bash:** `source latex_docs/venv_latex/Scripts/activate`
