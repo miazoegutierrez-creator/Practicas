@@ -4,7 +4,7 @@ Repositorio con mis prácticas de programación, matemáticas y animaciones en P
 
 ## Contenido
 
-- `Manim/` — Documentos con Manim.
+- `manim/` — Documentos con Manim.
 - `proyecto_Euler/` — Ejercicios y soluciones de Proyecto Euler.
 - `calendario_maya` — Práctica relacionada con el calendario maya.
 - `latex_docs/` — Documentos generados en LATEX
