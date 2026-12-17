@@ -13,7 +13,8 @@ Repositorio con mis prácticas de programación, matemáticas y animaciones en P
 1. Activar el entorno virtual:
    - **PowerShell:** `.\venv\Scripts\Activate.ps1`
 2. Renderizar proyecto: 
-   - Escribiendo en la terminal python calendario_maya
+    ```bash
+    python calendario_maya
 
    
 ## Cómo ejecutar las escenas de Manim

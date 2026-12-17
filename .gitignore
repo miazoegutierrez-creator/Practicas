@@ -4,3 +4,14 @@ venv/
 media/
 pycache_cache/
 index.html
+
+# LaTeX
+latex_docs/build/
+latex_docs/venv_latex/
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.toc
