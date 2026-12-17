@@ -12,6 +12,7 @@ class EjemploBasico(Scene):
         self.play(titulo.animate.to_edge(UP))
 
         self.play(Create(cuadrado))
-        self.play(Transform(cuadrado, circulo))
+        self.play(Transform(cuadrado, circulo,))
         self.wait(1)
-        
+
+#.\venv\Scripts\Activate.ps1 (para activar el venv)
